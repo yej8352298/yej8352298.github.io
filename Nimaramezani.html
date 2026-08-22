@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nima Ramezani Nasab | UI/UX Designer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* تم رنگی مشابه تصویر با گرادیانت‌های بنفش */
+        body {
+            background-color: #0d0914; /* پس‌زمینه بسیار تیره */
+            color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        
+        /* افکت نئونی و گرادیانت متنی */
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-image: linear-gradient(90deg, #9f7aea, #ed64a6);
+        }
+
+        /* افکت هاله بنفش پشت المان‌ها */
+        .glow-bg {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(139,92,246,0.15) 0%, rgba(13,9,20,0) 70%);
+            border-radius: 50%;
+            z-index: -1;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(139, 92, 246, 0.3);
+            border-color: rgba(139, 92, 246, 0.5);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="antialiased relative overflow-x-hidden">
+
+    <!-- هاله‌های نور پس‌زمینه -->
+    <div class="glow-bg top-20 left-20"></div>
+    <div class="glow-bg bottom-40 right-10" style="width: 500px; height: 500px;"></div>
+
+    <!-- Navigation -->
+    <nav class="max-w-6xl mx-auto px-6 py-8 flex justify-between items-center">
+        <div class="font-bold text-2xl tracking-tighter">NR.</div>
+        <div class="flex gap-8 text-sm text-gray-400">
+            <a href="#work" class="hover:text-white transition">Work</a>
+            <a href="#about" class="hover:text-white transition">About</a>
+            <a href="#contact" class="hover:text-white transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="max-w-4xl mx-auto px-6 py-32 text-center relative">
+        <p class="text-gray-400 mb-4 tracking-widest text-sm uppercase">Hi, I am Nima Ramezani Nasab</p>
+        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 leading-tight">
+            I craft digital experiences that <br>
+            <span class="text-gradient font-serif italic">make sense.</span>
+        </h1>
+        
+        <div class="mt-12 text-left md:text-center max-w-2xl mx-auto">
+            <h2 class="text-2xl font-semibold mb-4">I'm a UI/UX Designer.</h2>
+            <p class="text-gray-400 leading-relaxed text-lg">
+                I am a 23-year-old senior student at the University of Isfahan with 2 years of experience in UI/UX design. I specialize in turning complex problems into intuitive, user-centric interfaces.
+            </p>
+        </div>
+    </header>
+
+    <!-- Work Experience / Projects -->
+    <section id="work" class="max-w-6xl mx-auto px-6 py-20">
+        <h3 class="text-3xl font-bold mb-12">Featured Projects</h3>
+        
+        <!-- Grid for Projects -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <!-- Project 1: Pofo -->
+            <div class="card-hover bg-[#151020] border border-gray-800 rounded-3xl p-8 relative overflow-hidden group cursor-pointer">
+                <!-- گرادیانت ظریف داخل کارت -->
+                <div class="absolute inset-0 bg-gradient-to-br from-purple-900/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                
+                <div class="relative z-10">
+                    <div class="w-12 h-12 bg-purple-900/50 rounded-xl flex items-center justify-center mb-6 text-2xl">🚀</div>
+                    <h4 class="text-2xl font-bold mb-3">Pofo Platform</h4>
+                    <p class="text-gray-400 mb-6 text-sm">Comprehensive UI/UX design with a complete case study focusing on conversion optimization.</p>
+                    <a href="#" class="inline-flex items-center text-sm font-semibold text-purple-400 hover:text-purple-300">
+                        View Case Study <span class="ml-2">→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 2: Tavanir -->
+            <div class="card-hover bg-[#151020] border border-gray-800 rounded-3xl p-8 relative overflow-hidden group cursor-pointer">
+                <div class="absolute inset-0 bg-gradient-to-br from-blue-900/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                
+                <div class="relative z-10">
+                    <div class="w-12 h-12 bg-blue-900/50 rounded-xl flex items-center justify-center mb-6 text-2xl">⚡</div>
+                    <h4 class="text-2xl font-bold mb-3">Tavanir Dashboard</h4>
+                    <p class="text-gray-400 mb-6 text-sm">Designing complex data dashboards for the Ministry of Electricity. Case study in progress.</p>
+                    <a href="#" class="inline-flex items-center text-sm font-semibold text-blue-400 hover:text-blue-300">
+                        View Details <span class="ml-2">→</span>
+                    </a>
+                </div>
+            </div>
+
+             <!-- Project 3: Micro Designs -->
+            <div class="card-hover bg-[#151020] border border-gray-800 rounded-3xl p-8 relative overflow-hidden group cursor-pointer md:col-span-2">
+                <div class="flex flex-col md:flex-row gap-8 items-center">
+                    <div class="md:w-1/2">
+                        <h4 class="text-2xl font-bold mb-3">Landing Pages & Micro Designs</h4>
+                        <p class="text-gray-400 mb-6 text-sm">A collection of various landing pages and rapid UI design projects executed over the past 2 years.</p>
+                        <a href="#" class="inline-flex items-center text-sm font-semibold text-gray-300 hover:text-white">
+                            Explore Gallery <span class="ml-2">→</span>
+                        </a>
+                    </div>
+                    <div class="md:w-1/2 w-full h-48 bg-gray-900 rounded-2xl flex items-center justify-center border border-gray-800">
+                         <span class="text-gray-600 text-sm">Collage of UI Shots</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="max-w-4xl mx-auto px-6 py-32 text-center">
+        <h3 class="text-4xl font-bold mb-6">Let's build something great.</h3>
+        <p class="text-gray-400 mb-10 max-w-xl mx-auto">
+            I am currently looking to join a cross-functional team in Isfahan or working remotely. If you have a project in mind, let's talk.
+        </p>
+        <a href="mailto:your-email@example.com" class="inline-block bg-white text-black px-8 py-4 rounded-full font-bold hover:scale-105 transition transform">
+            Get in Touch
+        </a>
+        
+        <div class="mt-16 flex justify-center gap-8 text-gray-500 text-sm">
+            <a href="#" class="hover:text-white transition">LinkedIn</a>
+            <a href="#" class="hover:text-white transition">Dribbble</a>
+            <a href="#" class="hover:text-white transition">Download Resume</a>
+        </div>
+    </section>
+
+</body>
+</html>
