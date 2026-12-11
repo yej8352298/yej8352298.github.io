@@ -11,129 +11,144 @@
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
         body {
-            background-color: #0b0b0c;
-            color: #f4f4f5;
+            background-color: #faf9f6;
+            color: #18181b;
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
             -webkit-font-smoothing: antialiased;
         }
         .font-serif-display {
             font-family: 'Instrument Serif', Georgia, serif;
         }
+        .hero-wash {
+            background:
+                radial-gradient(circle at 15% 20%, rgba(59, 130, 246, 0.10) 0%, transparent 45%),
+                radial-gradient(circle at 85% 15%, rgba(245, 158, 11, 0.09) 0%, transparent 40%),
+                radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.08) 0%, transparent 50%);
+        }
         .project-card {
-            background-color: #121214;
-            border: 1px solid #222226;
-            transition: border-color 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+            background-color: #ffffff;
+            border: 1px solid #e7e5e0;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
         }
         .project-card:hover {
-            border-color: #3f3f46;
-            background-color: #161619;
-            transform: translateY(-2px);
+            transform: translateY(-3px);
+            box-shadow: 0 18px 36px -16px rgba(24, 24, 27, 0.10);
         }
     </style>
 </head>
-<body class="selection:bg-zinc-200 selection:text-zinc-900">
+<body class="selection:bg-indigo-600 selection:text-white">
 
-    <!-- Navigation -->
-    <nav class="max-w-5xl mx-auto px-6 py-8 flex justify-between items-center border-b border-zinc-900">
-        <a href="#" class="text-sm font-semibold tracking-tight text-zinc-100">
-            Nima Ramezani
-        </a>
-        <div class="flex items-center gap-7 text-sm text-zinc-400">
-            <a href="#work" class="hover:text-zinc-100 transition">Work</a>
-            <a href="#about" class="hover:text-zinc-100 transition">About</a>
-            <a href="#contact" class="hover:text-zinc-100 transition">Contact</a>
-            <a href="./Nima-Ramezani-Nasab-UIUX-Resume.pdf" target="_blank" class="hidden sm:inline-flex items-center gap-1.5 text-zinc-100 border border-zinc-800 hover:border-zinc-600 px-3.5 py-1.5 rounded-full text-xs font-medium transition">
-                Resume
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+    <!-- Top Ambient Background -->
+    <div class="hero-wash">
+        <!-- Navigation -->
+        <nav class="max-w-5xl mx-auto px-6 py-7 flex justify-between items-center">
+            <a href="#" class="text-sm font-semibold tracking-tight text-zinc-900 flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
+                Nima Ramezani
             </a>
-        </div>
-    </nav>
+            <div class="flex items-center gap-7 text-sm text-zinc-600">
+                <a href="#work" class="hover:text-zinc-950 transition">Work</a>
+                <a href="#about" class="hover:text-zinc-950 transition">About</a>
+                <a href="#contact" class="bg-zinc-900 text-white hover:bg-indigo-600 px-4 py-2 rounded-full text-xs font-medium transition">
+                    Let’s Talk
+                </a>
+            </div>
+        </nav>
 
-    <!-- Hero -->
-    <header class="max-w-5xl mx-auto px-6 pt-24 pb-20 md:pt-32 md:pb-28">
-        <div class="inline-flex items-center gap-2 text-xs text-zinc-400 border border-zinc-800/80 bg-zinc-900/50 px-3 py-1.5 rounded-full mb-8">
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-            Available for UI/UX roles & product teams
-        </div>
+        <!-- Hero -->
+        <header class="max-w-5xl mx-auto px-6 pt-20 pb-24 md:pt-28 md:pb-32">
+            <div class="inline-flex items-center gap-2 text-xs font-medium text-emerald-800 bg-emerald-50 border border-emerald-200/80 px-3.5 py-1.5 rounded-full mb-8">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                Available for UI/UX roles & product teams
+            </div>
 
-        <h1 class="text-4xl sm:text-6xl md:text-7xl font-normal tracking-tight leading-[1.08] text-zinc-100 max-w-4xl">
-            Designing clear interfaces for
-            <span class="font-serif-display italic text-zinc-300 font-normal">complex products.</span>
-        </h1>
+            <h1 class="text-4xl sm:text-6xl md:text-7xl font-normal tracking-tight leading-[1.06] text-zinc-950 max-w-4xl">
+                Designing clear interfaces for
+                <span class="font-serif-display italic text-indigo-600 font-normal">complex products.</span>
+            </h1>
 
-        <p class="mt-8 text-base sm:text-lg text-zinc-400 max-w-2xl leading-relaxed font-light">
-            I’m Nima Ramezani Nasab, a UI/UX Designer and Computer Engineering student at the University of Isfahan. I focus on turning dense workflows into structured, usable web and mobile products—from user flows and design systems to frontend handoff.
-        </p>
+            <p class="mt-7 text-base sm:text-lg text-zinc-600 max-w-2xl leading-relaxed">
+                I’m Nima Ramezani Nasab, a UI/UX Designer with 2 years of experience and Computer Engineering student at the University of Isfahan. I focus on turning dense workflows into structured, usable web and mobile products—from user flows and design systems to frontend handoff.
+            </p>
 
-        <div class="mt-10 flex flex-wrap items-center gap-4">
-            <a href="#work" class="bg-zinc-100 text-zinc-950 px-6 py-3 rounded-full text-sm font-medium hover:bg-white transition">
-                Selected Work
-            </a>
-            <a href="./Nima-Ramezani-Nasab-UIUX-Resume.pdf" target="_blank" class="border border-zinc-800 text-zinc-200 px-6 py-3 rounded-full text-sm font-medium hover:border-zinc-600 hover:text-white transition">
-                Download Resume (PDF)
-            </a>
-        </div>
-    </header>
+            <div class="mt-10 flex flex-wrap items-center gap-3.5">
+                <a href="#work" class="bg-indigo-600 text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-indigo-700 shadow-sm shadow-indigo-600/20 transition">
+                    View Selected Work
+                </a>
+                <a href="#contact" class="bg-white border border-zinc-300 text-zinc-800 px-6 py-3 rounded-full text-sm font-medium hover:border-zinc-400 hover:bg-zinc-50 transition">
+                    Get in Touch
+                </a>
+            </div>
+        </header>
+    </div>
 
     <!-- Selected Work -->
-    <section id="work" class="max-w-5xl mx-auto px-6 py-20 border-t border-zinc-900">
+    <section id="work" class="max-w-5xl mx-auto px-6 py-20 border-t border-zinc-200/80">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
             <div>
-                <p class="text-xs uppercase tracking-widest text-zinc-500 mb-2">Selected Work</p>
-                <h2 class="text-2xl sm:text-3xl font-medium tracking-tight text-zinc-100">Featured Projects</h2>
+                <p class="text-xs font-semibold uppercase tracking-widest text-indigo-600 mb-2">Selected Work</p>
+                <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-950">Featured Projects</h2>
             </div>
             <p class="text-sm text-zinc-500 max-w-sm">
                 Real-world web platforms and mobile products designed with focus on usability and developer handoff.
             </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
 
             <!-- Project 1: Tavanir -->
-            <a href="https://new-eservice.demo.khateroshan.com/" target="_blank" rel="noopener noreferrer" class="project-card rounded-2xl p-8 flex flex-col justify-between group">
+            <a href="https://new-eservice.demo.khateroshan.com/" target="_blank" rel="noopener noreferrer" class="project-card hover:border-blue-300 rounded-2xl p-8 flex flex-col justify-between group">
                 <div>
                     <div class="flex items-center justify-between mb-6">
-                        <span class="text-xs text-zinc-400 border border-zinc-800 px-2.5 py-1 rounded-md">Web Platform</span>
-                        <svg class="w-4 h-4 text-zinc-500 group-hover:text-zinc-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+                        <span class="text-xs font-medium text-blue-700 bg-blue-50 border border-blue-200/70 px-3 py-1 rounded-full">
+                            Web Platform
+                        </span>
+                        <span class="w-8 h-8 rounded-full bg-zinc-100 group-hover:bg-blue-600 group-hover:text-white text-zinc-600 flex items-center justify-center transition">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+                        </span>
                     </div>
-                    <h3 class="text-xl font-medium text-zinc-100 mb-3">Tavanir E-Service Portal</h3>
-                    <p class="text-sm text-zinc-400 leading-relaxed mb-6">
+                    <h3 class="text-xl font-semibold text-zinc-950 mb-3 group-hover:text-blue-700 transition">
+                        Tavanir E-Service Portal
+                    </h3>
+                    <p class="text-sm text-zinc-600 leading-relaxed mb-7">
                         Redesigned the citizen e-service experience for Iran’s national electricity utility. Simplified dense multi-step service forms, billing views, and status tracking using a modular Figma component system.
                     </p>
                 </div>
-                <div class="pt-5 border-t border-zinc-800/80 flex items-center justify-between">
-                    <div class="flex flex-wrap gap-2 text-xs text-zinc-500">
-                        <span>Information Architecture</span>
-                        <span>·</span>
-                        <span>Design System</span>
-                        <span>·</span>
-                        <span>Visual QA</span>
+                <div class="pt-5 border-t border-zinc-100 flex items-center justify-between gap-3">
+                    <div class="flex flex-wrap gap-1.5 text-[11px] font-medium text-zinc-500">
+                        <span class="bg-zinc-100 px-2.5 py-1 rounded-md">IA</span>
+                        <span class="bg-zinc-100 px-2.5 py-1 rounded-md">Design System</span>
+                        <span class="bg-zinc-100 px-2.5 py-1 rounded-md">Visual QA</span>
                     </div>
-                    <span class="text-xs font-medium text-zinc-200 group-hover:underline shrink-0 ml-2">Live Demo</span>
+                    <span class="text-xs font-semibold text-blue-700 shrink-0">Live Demo →</span>
                 </div>
             </a>
 
             <!-- Project 2: Poofo -->
-            <a href="https://www.poofo.net/" target="_blank" rel="noopener noreferrer" class="project-card rounded-2xl p-8 flex flex-col justify-between group">
+            <a href="https://www.poofo.net/" target="_blank" rel="noopener noreferrer" class="project-card hover:border-teal-300 rounded-2xl p-8 flex flex-col justify-between group">
                 <div>
                     <div class="flex items-center justify-between mb-6">
-                        <span class="text-xs text-zinc-400 border border-zinc-800 px-2.5 py-1 rounded-md">Mobile App & Web</span>
-                        <svg class="w-4 h-4 text-zinc-500 group-hover:text-zinc-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+                        <span class="text-xs font-medium text-teal-700 bg-teal-50 border border-teal-200/70 px-3 py-1 rounded-full">
+                            Mobile App & Web
+                        </span>
+                        <span class="w-8 h-8 rounded-full bg-zinc-100 group-hover:bg-teal-600 group-hover:text-white text-zinc-600 flex items-center justify-center transition">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+                        </span>
                     </div>
-                    <h3 class="text-xl font-medium text-zinc-100 mb-3">Poofo — Autism Support Platform</h3>
-                    <p class="text-sm text-zinc-400 leading-relaxed mb-6">
+                    <h3 class="text-xl font-semibold text-zinc-950 mb-3 group-hover:text-teal-700 transition">
+                        Poofo — Autism Support Platform
+                    </h3>
+                    <p class="text-sm text-zinc-600 leading-relaxed mb-7">
                         Designed the core UI/UX connecting parents of children with autism to specialized therapists. Focused on low-friction navigation, clear therapist discovery, and predictable booking flows.
                     </p>
                 </div>
-                <div class="pt-5 border-t border-zinc-800/80 flex items-center justify-between">
-                    <div class="flex flex-wrap gap-2 text-xs text-zinc-500">
-                        <span>User Flows</span>
-                        <span>·</span>
-                        <span>Prototyping</span>
-                        <span>·</span>
-                        <span>UI Kit</span>
+                <div class="pt-5 border-t border-zinc-100 flex items-center justify-between gap-3">
+                    <div class="flex flex-wrap gap-1.5 text-[11px] font-medium text-zinc-500">
+                        <span class="bg-zinc-100 px-2.5 py-1 rounded-md">User Flows</span>
+                        <span class="bg-zinc-100 px-2.5 py-1 rounded-md">Prototyping</span>
+                        <span class="bg-zinc-100 px-2.5 py-1 rounded-md">UI Kit</span>
                     </div>
-                    <span class="text-xs font-medium text-zinc-200 group-hover:underline shrink-0 ml-2">Visit Site</span>
+                    <span class="text-xs font-semibold text-teal-700 shrink-0">Visit Site →</span>
                 </div>
             </a>
 
@@ -141,75 +156,79 @@
     </section>
 
     <!-- About & Capabilities -->
-    <section id="about" class="max-w-5xl mx-auto px-6 py-20 border-t border-zinc-900">
+    <section id="about" class="max-w-5xl mx-auto px-6 py-20 border-t border-zinc-200/80">
         <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
             <div class="md:col-span-5">
-                <p class="text-xs uppercase tracking-widest text-zinc-500 mb-2">About</p>
-                <h2 class="text-2xl sm:text-3xl font-medium tracking-tight text-zinc-100 mb-4">
+                <p class="text-xs font-semibold uppercase tracking-widest text-indigo-600 mb-2">About</p>
+                <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-950 mb-4">
                     Design thinking backed by engineering literacy.
                 </h2>
-                <p class="text-sm text-zinc-400 leading-relaxed">
+                <p class="text-sm text-zinc-600 leading-relaxed">
                     Studying Computer Engineering helps me design interfaces that aren’t just clean in Figma, but practical to build. I care about clear states, responsive constraints, and smooth handoff with frontend developers.
                 </p>
             </div>
 
-            <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-8">
-                <div>
-                    <h3 class="text-xs uppercase tracking-widest text-zinc-500 mb-4">UI / UX Design</h3>
-                    <ul class="space-y-2.5 text-sm text-zinc-300">
-                        <li>User Flows & Information Architecture</li>
-                        <li>Wireframing & Interactive Prototyping</li>
-                        <li>Responsive Web & Mobile UI</li>
-                        <li>Design Systems (Atomic Design)</li>
-                        <li>Frontend Handoff & Visual QA</li>
+            <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="bg-white border border-zinc-200/80 rounded-2xl p-6">
+                    <h3 class="text-xs font-semibold uppercase tracking-widest text-zinc-400 mb-4">UI / UX Design</h3>
+                    <ul class="space-y-2.5 text-sm text-zinc-700">
+                        <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>User Flows & IA</li>
+                        <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Wireframing & Prototyping</li>
+                        <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Responsive Web & Mobile UI</li>
+                        <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Design Systems (Atomic Design)</li>
+                        <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Frontend Handoff & Visual QA</li>
                     </ul>
                 </div>
 
-                <div>
-                    <h3 class="text-xs uppercase tracking-widest text-zinc-500 mb-4">Tools & Background</h3>
-                    <ul class="space-y-2.5 text-sm text-zinc-300">
-                        <li>Figma (Auto Layout, Variants, Variables)</li>
-                        <li>Adobe Illustrator & Photoshop</li>
-                        <li>Usability & Heuristic Evaluation</li>
-                        <li>HTML / CSS Fundamentals</li>
-                        <li>B.Sc. Computer Engineering, Univ. of Isfahan</li>
+                <div class="bg-white border border-zinc-200/80 rounded-2xl p-6">
+                    <h3 class="text-xs font-semibold uppercase tracking-widest text-zinc-400 mb-4">Tools & Background</h3>
+                    <ul class="space-y-2.5 text-sm text-zinc-700">
+                        <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>Figma (Auto Layout, Variants)</li>
+                        <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>Adobe Illustrator & Photoshop</li>
+                        <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>Usability & Heuristic Review</li>
+                        <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>HTML / CSS Fundamentals</li>
+                        <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>B.Sc. Computer Eng, Univ. of Isfahan</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact -->
-    <section id="contact" class="max-w-5xl mx-auto px-6 py-24 border-t border-zinc-900">
-        <div class="max-w-2xl">
-            <p class="text-xs uppercase tracking-widest text-zinc-500 mb-2">Contact</p>
-            <h2 class="text-3xl sm:text-4xl font-medium tracking-tight text-zinc-100 mb-4">
-                Let’s work together.
-            </h2>
-            <p class="text-sm sm:text-base text-zinc-400 leading-relaxed mb-8">
-                Open to full-time, part-time, and remote UI/UX design opportunities. Reach out directly by email or phone.
-            </p>
+    <!-- Contact Banner -->
+    <section id="contact" class="max-w-5xl mx-auto px-6 py-12">
+        <div class="rounded-3xl bg-[#141726] text-white p-10 sm:p-14 relative overflow-hidden">
+            <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-indigo-500/20 blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-teal-500/15 blur-3xl pointer-events-none"></div>
 
-            <div class="flex flex-wrap items-center gap-4">
-                <a href="mailto:nimaaramezani@gmail.com" class="bg-zinc-100 text-zinc-950 px-6 py-3 rounded-full text-sm font-medium hover:bg-white transition">
-                    nimaaramezani@gmail.com
-                </a>
-                <a href="tel:+989367412290" class="border border-zinc-800 text-zinc-300 px-6 py-3 rounded-full text-sm font-medium hover:border-zinc-600 hover:text-white transition">
-                    +98 936 741 2290
-                </a>
+            <div class="relative z-10 max-w-2xl">
+                <p class="text-xs font-semibold uppercase tracking-widest text-indigo-300 mb-3">Contact</p>
+                <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight mb-4">
+                    Let’s work together.
+                </h2>
+                <p class="text-sm sm:text-base text-zinc-300 leading-relaxed mb-8">
+                    Open to full-time, part-time, and remote UI/UX design opportunities. Reach out directly by email or phone.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-3.5">
+                    <a href="mailto:nimaaramezani@gmail.com" class="bg-white text-zinc-950 px-6 py-3 rounded-full text-sm font-medium hover:bg-indigo-50 transition">
+                        nimaaramezani@gmail.com
+                    </a>
+                    <a href="tel:+989367412290" class="border border-white/20 text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-white/10 transition">
+                        +98 936 741 2290
+                    </a>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="max-w-5xl mx-auto px-6 py-8 border-t border-zinc-900 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-zinc-500">
+    <footer class="max-w-5xl mx-auto px-6 py-10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-zinc-500">
         <p>© 2026 Nima Ramezani Nasab. Based in Isfahan, Iran.</p>
         <div class="flex items-center gap-6">
-            <!-- لینک بیهنس و لینکدینت رو جایگزین # کن -->
-            <!-- <a href="https://behance.net/YOUR_USERNAME" target="_blank" class="hover:text-zinc-200 transition">Behance</a> -->
-            <!-- <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank" class="hover:text-zinc-200 transition">LinkedIn</a> -->
-            <a href="./Nima-Ramezani-Nasab-UIUX-Resume.pdf" target="_blank" class="hover:text-zinc-200 transition">Resume PDF</a>
-            <a href="mailto:nimaaramezani@gmail.com" class="hover:text-zinc-200 transition">Email</a>
+            <!-- <a href="https://behance.net/YOUR_USERNAME" target="_blank" class="hover:text-zinc-900 transition">Behance</a> -->
+            <!-- <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank" class="hover:text-zinc-900 transition">LinkedIn</a> -->
+            <a href="mailto:nimaaramezani@gmail.com" class="hover:text-zinc-900 transition">Email</a>
+            <a href="tel:+989367412290" class="hover:text-zinc-900 transition">Phone</a>
         </div>
     </footer>
 
